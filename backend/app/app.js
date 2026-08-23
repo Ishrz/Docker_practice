@@ -1,7 +1,7 @@
 import express from "express";
 
 const app = express()
-const PORT= 3000
+
 
 app.use(express.json())
 app.use(express.urlencoded({limit:"10MB"}))
@@ -25,9 +25,4 @@ app.get("/names", (req,res) => {
     res.json(names)
 })
 
-
-
-
-app.listen(PORT,() => {
-    console.log(`server is running on ${PORT} .....`)
-})
+export default app
