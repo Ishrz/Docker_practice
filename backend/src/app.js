@@ -19,7 +19,8 @@ app.get("/data", (req,res) => {
 app.get("/names", (req,res) => {
     const names=[
         {name:"alice", gender:"feamle"}, 
-        {name:"alex", gender:"male"}
+        {name:"alex", gender:"male"},
+        {name:"sam", gender:"N/A"}
     ]
 
     res.json(names)
